@@ -1,0 +1,86 @@
+{
+    "campers": {
+        "1023162567": {
+            "nombre": "Juan David Marin Gonzalez",
+            "apellidos": "marin",
+            "direccion": "calle 10b n 88a-27",
+            "acudiente": "juan carlos laca",
+            "telefono_celular": "3203530698",
+            "telefono_fijo": "9898988",
+            "estado": "Inscrito",
+            "riesgo": "Bajo",
+            "ruta_asignada": null,
+            "trainer_asignado": null,
+            "modulos": {},
+            "nota_final": 0
+        }
+    },
+    "trainers": {
+        "T001": {
+            "nombre": "Edwer Salas",
+            "horario": {
+                "inicio": 6,
+                "fin": 14
+            },
+            "especialidades": [
+                "Java",
+                "NetCore"
+            ],
+            "rutas_asignadas": [],
+            "disponible": true
+        },
+        "T002": {
+            "nombre": "Pedro",
+            "horario": {
+                "inicio": 6,
+                "fin": 18
+            },
+            "especialidades": [
+                "NodeJS",
+                "Java"
+            ],
+            "rutas_asignadas": [],
+            "disponible": true
+        },
+        "T003": {
+            "nombre": "Jholiver",
+            "horario": {
+                "inicio": 6,
+                "fin": 14
+            },
+            "especialidades": [
+                "Java",
+                "NetCore"
+            ],
+            "rutas_asignadas": [],
+            "disponible": true
+        },
+        "T004": {
+            "nombre": "Cristian",
+            "horario": {
+                "inicio": 10,
+                "fin": 18
+            },
+            "especialidades": [
+                "Java",
+                "NodeJS"
+            ],
+            "rutas_asignadas": [],
+            "disponible": true
+        },
+        "T005": {
+            "nombre": "Kevin David",
+            "horario": {
+                "inicio": 6,
+                "fin": 14
+            },
+            "especialidades": [
+                "Java"
+            ],
+            "rutas_asignadas": [],
+            "disponible": true
+        }
+    },
+    "coordinadores": {},
+    "rutas": {}
+}
