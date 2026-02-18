@@ -36,13 +36,13 @@ def cargar_datos():
         return datos
     
     except json.JSONDecodeError:
-        print("⚠️  Error al leer el archivo JSON. Creando uno nuevo.")
+        print("Error al leer el archivo JSON. Creando uno nuevo.")
         with open(archivo, "w", encoding="utf-8") as f:
             json.dump(estructura_base, f, indent=4, ensure_ascii=False)
         return estructura_base
     
     except Exception as e:
-        print(f"❌ Error inesperado: {e}")
+        print(f"Error inesperado: {e}")
         return estructura_base
 
 def guardar_datos(datos):
@@ -57,7 +57,7 @@ def guardar_datos(datos):
         return True
     
     except Exception as e:
-        print(f"❌ Error al guardar datos: {e}")
+        print(f"Error al guardar datos: {e}")
         return False
 
 def limpiar_pantalla():

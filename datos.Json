@@ -1,15 +1,15 @@
 {
     "campers": {
         "1023162567": {
-            "nombre": "Juan David Marin Gonzalez",
-            "apellidos": "marin",
+            "nombre": "Juan David",
+            "apellidos": "Marin Gonzalez",
             "direccion": "calle 10b n 88a-27",
-            "acudiente": "juan carlos laca",
+            "acudiente": "Patricia bermudez",
             "telefono_celular": "3203530698",
-            "telefono_fijo": "9898988",
-            "estado": "Inscrito",
+            "telefono_fijo": "",
+            "estado": "Cursando",
             "riesgo": "Bajo",
-            "ruta_asignada": null,
+            "ruta_asignada": "NodeJS",
             "trainer_asignado": null,
             "modulos": {},
             "nota_final": 0
@@ -82,5 +82,59 @@
         }
     },
     "coordinadores": {},
-    "rutas": {}
+    "rutas": {
+        "NodeJS": {
+            "capacidad": 33,
+            "campers_asignados": [
+                "1023162567"
+            ],
+            "trainer_asignado": null,
+            "especialidad": "NodeJS",
+            "modulos": {
+                "modulo_1": {
+                    "nombre": "Fundamentos de programacion",
+                    "fecha_inicio": null,
+                    "fecha_fin": null,
+                    "salon": null,
+                    "completado": false
+                },
+                "modulo_2": {
+                    "nombre": "Introduccion a la algoritmia",
+                    "fecha_inicio": null,
+                    "fecha_fin": null,
+                    "salon": null,
+                    "completado": false
+                },
+                "modulo_3": {
+                    "nombre": "PSeInt y Python",
+                    "fecha_inicio": null,
+                    "fecha_fin": null,
+                    "salon": null,
+                    "completado": false
+                },
+                "modulo_4": {
+                    "nombre": "Programacion Web (HTML, CSS, Bootstrap)",
+                    "fecha_inicio": null,
+                    "fecha_fin": null,
+                    "salon": null,
+                    "completado": false
+                },
+                "modulo_5": {
+                    "nombre": "Bases de datos (MySQL, MongoDB, PostgreSQL)",
+                    "fecha_inicio": null,
+                    "fecha_fin": null,
+                    "salon": null,
+                    "completado": false
+                },
+                "modulo_6": {
+                    "nombre": "Backend (NodeJS, Express)",
+                    "fecha_inicio": null,
+                    "fecha_fin": null,
+                    "salon": null,
+                    "completado": false
+                }
+            },
+            "areas_entrenamiento": []
+        }
+    }
 }
